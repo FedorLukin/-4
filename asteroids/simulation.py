@@ -3,8 +3,8 @@ from dataclasses import dataclass
 from math import ceil, cos, hypot, pi, sin
 from random import uniform
 
-from ball import Ball
-from tree import Point, QuadTree, Rect
+from .ball import Ball
+from .tree import Point, QuadTree, Rect
 
 
 @dataclass(frozen=True)

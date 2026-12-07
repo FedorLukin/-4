@@ -3,9 +3,9 @@ import tkinter as tk
 from math import cos, sin
 from tkinter import messagebox, ttk
 
-from game import Game
-from simulation import Settings
-from tree import QuadTree
+from .game import Game
+from .simulation import Settings
+from .tree import QuadTree
 
 
 class App:

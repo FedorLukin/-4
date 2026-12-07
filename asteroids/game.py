@@ -2,9 +2,9 @@
 from dataclasses import dataclass
 from math import cos, hypot, pi, sin
 
-from ball import Ball
-from simulation import Settings, Simulation
-from tree import Rect
+from .ball import Ball
+from .simulation import Settings, Simulation
+from .tree import Rect
 
 
 @dataclass
